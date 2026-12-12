@@ -25,9 +25,11 @@ Drain resistance is obtained from the slope of the drain characteristic:
 rd = dVDS / dID    (with VGS kept constant)
 4. CIRCUIT DIAGRAM
 A. Transfer Characteristics – Connect the MOSFET circuit in LTspice. VGS is varied while maintaining a constant VDS, and the corresponding ID is observed.
-[Insert LTspice Transfer Characteristics Circuit Diagram Here]
+<img width="1020" height="542" alt="Screenshot 2026-12-12 130625" src="https://github.com/user-attachments/assets/b6792a84-1f61-48c8-afb3-fe4665c85181" />
+
 B. Drain Characteristics – Connect the MOSFET circuit in LTspice. VDS is varied for different constant values of VGS, and the corresponding ID is observed.
-[Insert LTspice Drain Characteristics Circuit Diagram Here]
+<img width="1022" height="538" alt="Screenshot 2026-12-12 130647" src="https://github.com/user-attachments/assets/b899ae99-ba74-4b60-8cb7-4303f9542002" />
+
 5. PROCEDURE
 A. Transfer Characteristics
 4.	Connect the MOSFET circuit as per the circuit diagram in LTspice.
@@ -70,21 +72,12 @@ S. No.	VDS (V)	VGS (V)	ID (mA)
 8			
 Repeat the observation for different constant values of VGS.
 Simulation Results
+<img width="1023" height="276" alt="Screenshot 2026-12-12 130718" src="https://github.com/user-attachments/assets/d011ab3c-18bc-4db5-983c-40f168c4d66b" />
+<img width="1027" height="275" alt="Screenshot 2026-12-12 130752 - Copy" src="https://github.com/user-attachments/assets/3bfd6488-30dc-4a22-84a8-c184d4ddf856" />
 
- ID vs. VDS for different values of VGS.
 
-
-
-8. CALCULATIONS
-Transconductance:
-gm = ΔID / ΔVGS
-Therefore,  gm = __________________ S
-Drain Resistance:
-rd = ΔVDS / ΔID
-Therefore,  rd = __________________ Ω
 9. RESULT
-Thus, the drain and transfer characteristics of the MOSFET were simulated using LTspice. The values of transconductance (gm) and drain resistance (rd) were determined from the respective characteristics.
-gm = __________________ S
+Thus, the drain and transfer characteristics of the MOSFET were simulated using LTspice. 
 rd = __________________ Ω
 10. PRECAUTIONS
 •	Check the MOSFET terminal connections before starting the simulation.
